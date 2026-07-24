@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Nadeesha Prasad  
 
-🚀 Passionate about Web Development | MERN Stack | Data Engineering 
+🚀 Passionate about Web Development | MERN Stack | Data Engineering Enthusiastic
 
 
 
